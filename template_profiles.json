@@ -1,0 +1,1881 @@
+{
+  "_note": "Colour profile per demo, extracted from templates/global-kit/. accepts_bg_compat lists the bg_compat values from product_catalog.csv that are safe against this demo's background.",
+  "generated_from": "templates/global-kit/*.json",
+  "demo_count": 60,
+  "profiles": {
+    "1": {
+      "demo_id": "1",
+      "title": "Couture",
+      "global_kit": "1",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#D30202",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#E6E6E6",
+          "#D30202",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#E4E4E4",
+        "#1D1D1D",
+        "#F3EBE0"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x630",
+      "category_size": "300x300"
+    },
+    "2": {
+      "demo_id": "2",
+      "title": "ReadyWear",
+      "global_kit": "2",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#B83D37",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#B83D37",
+          "#767676",
+          "#E6E6E6"
+        ]
+      },
+      "background_source": "default",
+      "section_backgrounds": [
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "400x500",
+      "category_size": "300x300"
+    },
+    "3": {
+      "demo_id": "3",
+      "title": "Diffusion",
+      "global_kit": "3",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#F9F2EA",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#F5EBDF",
+          "#F9F2EA",
+          "#B83D37",
+          "#E6E6E6",
+          "#767676"
+        ]
+      },
+      "background_source": "default",
+      "section_backgrounds": [
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "360x485",
+      "category_size": "300x300"
+    },
+    "4": {
+      "demo_id": "4",
+      "title": "Bridge",
+      "global_kit": "4",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#FF8E19",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#E6E6E6",
+          "#FF8E19",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F3EBE0",
+        "#F7F7F7",
+        "#9F2C25",
+        "#1D1D1D"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "400x460",
+      "category_size": "400x550"
+    },
+    "5": {
+      "demo_id": "5",
+      "title": "Masketier",
+      "global_kit": "5",
+      "palette": {
+        "background": "#F8F7F1",
+        "text": "#1D1D1D",
+        "accent": "#B83D37",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676",
+          "#E6E6E6",
+          "#B83D37"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F8F7F1",
+        "#FFFFFF",
+        "#F9F2EA"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x600",
+      "category_size": "110x110"
+    },
+    "6": {
+      "demo_id": "6",
+      "title": "Retromark",
+      "global_kit": "6",
+      "palette": {
+        "background": "#FEF7F3",
+        "text": "#1D1D1D",
+        "accent": "#B83D37",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#B83D37",
+          "#767676",
+          "#E6E6E6"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FEF7F3",
+        "#F7F7F7",
+        "#FFFFFF",
+        "#1D1D1D"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "335x335",
+      "category_size": "80x80"
+    },
+    "7": {
+      "demo_id": "7",
+      "title": "Fushion",
+      "global_kit": "7",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#D30202",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676",
+          "#ECEDEC",
+          "#D30202"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#1D1D1D",
+        "#F8F7F1"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "335x450",
+      "category_size": "260x260"
+    },
+    "8": {
+      "demo_id": "8",
+      "title": "Ecology",
+      "global_kit": "8",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#C68566",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#C68566",
+          "#767676",
+          "#E6E6E6",
+          "#C7C0C0"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#FFE896",
+        "#F7F7F7",
+        "#1D1D1D"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x670",
+      "category_size": "890x700"
+    },
+    "9": {
+      "demo_id": "9",
+      "title": "Bohemian",
+      "global_kit": "9",
+      "palette": {
+        "background": "#F3EBE0",
+        "text": "#1D1D1D",
+        "accent": "#B83D37",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676",
+          "#E6E6E6",
+          "#B83D37"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F3EBE0"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x560",
+      "category_size": "960x880"
+    },
+    "10": {
+      "demo_id": "10",
+      "title": "Auralista",
+      "global_kit": "10",
+      "palette": {
+        "background": "#F3EBE0",
+        "text": "#1D1D1D",
+        "accent": "#EB1919",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676",
+          "#ECEDEC",
+          "#EB1919",
+          "#D8D8D8",
+          "#E6E6E6"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F3EBE0"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x450",
+      "category_size": "955x830"
+    },
+    "11": {
+      "demo_id": "11",
+      "title": "Meniac",
+      "global_kit": "11",
+      "palette": {
+        "background": "#B72635",
+        "text": "#1D1D1D",
+        "accent": "#B72635",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#B72635",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#B72635",
+        "#FFFFFF"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "280x350",
+      "category_size": "350x480"
+    },
+    "12": {
+      "demo_id": "12",
+      "title": "Causual",
+      "global_kit": "12",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#F2E654",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#F2E654",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F7F7F7",
+        "#1D1D1D"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "435x600",
+      "category_size": "435x550"
+    },
+    "13": {
+      "demo_id": "13",
+      "title": "Kinetic",
+      "global_kit": "13",
+      "palette": {
+        "background": "#F7F7F7",
+        "text": "#1D1D1D",
+        "accent": "#D30202",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676",
+          "#D30202"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F7F7F7"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "340x490",
+      "category_size": "450x600"
+    },
+    "14": {
+      "demo_id": "14",
+      "title": "Gracefully",
+      "global_kit": "14",
+      "palette": {
+        "background": "#B9492D",
+        "text": "#1D1D1D",
+        "accent": "#B83D37",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676",
+          "#B83D37"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#B9492D",
+        "#FEF7F3"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "340x510",
+      "category_size": "440x650"
+    },
+    "15": {
+      "demo_id": "15",
+      "title": "Modestaan",
+      "global_kit": "15",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#DD1212",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#DD1212",
+          "#767676",
+          "#5C5C5C"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#FEF7F3",
+        "#1D1D1D"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "340x510",
+      "category_size": "440x650"
+    },
+    "16": {
+      "demo_id": "16",
+      "title": "Desilusive",
+      "global_kit": "16",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#767676",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "315x470",
+      "category_size": "1060x650"
+    },
+    "17": {
+      "demo_id": "17",
+      "title": "Comforte",
+      "global_kit": "17",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#BA2B23",
+        "all": [
+          "#3B3738",
+          "#BA2B23",
+          "#FFFFFF",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "default",
+      "section_backgrounds": [
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x600",
+      "category_size": "350x400"
+    },
+    "18": {
+      "demo_id": "18",
+      "title": "Veloure",
+      "global_kit": "18",
+      "palette": {
+        "background": "#F3EDE6",
+        "text": "#1D1D1D",
+        "accent": "#E0578A",
+        "all": [
+          "#3B3738",
+          "#E0578A",
+          "#FFFFFF",
+          "#767676",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F3EDE6",
+        "#F7F7F7",
+        "#FFFFFF",
+        "#896862",
+        "#E956CD"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "400x530",
+      "category_size": "395x550"
+    },
+    "19": {
+      "demo_id": "19",
+      "title": "Bridalla",
+      "global_kit": "19",
+      "palette": {
+        "background": "#F8F7F1",
+        "text": "#1D1D1D",
+        "accent": "#1D1D1D",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F8F7F1"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "400x550",
+      "category_size": "635x890"
+    },
+    "20": {
+      "demo_id": "20",
+      "title": "Comfooter",
+      "global_kit": "20",
+      "palette": {
+        "background": "#DCB3F6",
+        "text": "#1D1D1D",
+        "accent": "#CAF2BB",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#B4E5A2",
+          "#CAF2BB",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#DCB3F6",
+        "#ED903C",
+        "#F3C3CF",
+        "#6398D9"
+      ],
+      "background_tone": "mid",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "330x330",
+      "category_size": "520x700"
+    },
+    "21": {
+      "demo_id": "21",
+      "title": "Vessoul",
+      "global_kit": "21",
+      "palette": {
+        "background": "#F9F3EE",
+        "text": "#1D1D1D",
+        "accent": "#B83D37",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#B83D37",
+          "#E6E6E6",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F9F3EE",
+        "#1D1D1D"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "410x410",
+      "category_size": "475x670"
+    },
+    "22": {
+      "demo_id": "22",
+      "title": "Handmadin",
+      "global_kit": "22",
+      "palette": {
+        "background": "#986F3E",
+        "text": "#1E170F",
+        "accent": "#FEFBF1",
+        "all": [
+          "#FEFBF1",
+          "#1E170F",
+          "#FFFFFF",
+          "#D7CCB8",
+          "#802824",
+          "#552C18",
+          "#241E17",
+          "#2F261A",
+          "#986F3E",
+          "#1D1D1D",
+          "#CCCCCC",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#986F3E"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "410x410",
+      "category_size": "475x670"
+    },
+    "23": {
+      "demo_id": "23",
+      "title": "Eleglance",
+      "global_kit": "23",
+      "palette": {
+        "background": "#414830",
+        "text": "#000000",
+        "accent": "#7B7369",
+        "all": [
+          "#000000",
+          "#7B7369",
+          "#1D1D1D",
+          "#FFFFFF"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#414830",
+        "#1D1D1D",
+        "#7B7369",
+        "#EDE2DD"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x565",
+      "category_size": "590x790"
+    },
+    "24": {
+      "demo_id": "24",
+      "title": "Timemachine",
+      "global_kit": "24",
+      "palette": {
+        "background": "#F7F7F7",
+        "text": "#1D1D1D",
+        "accent": "#B32934",
+        "all": [
+          "#B32934",
+          "#E6E6E6",
+          "#1D1D1D",
+          "#FFFFFF",
+          "#AA9F9F",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F7F7F7",
+        "#FFFFFF",
+        "#FEF7F3"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "370x450",
+      "category_size": "520x700"
+    },
+    "25": {
+      "demo_id": "25",
+      "title": "Glowrious",
+      "global_kit": "25",
+      "palette": {
+        "background": "#F3EBE1",
+        "text": "#021C13",
+        "accent": "#FAE5D7",
+        "all": [
+          "#221F17",
+          "#FFFFFF",
+          "#FAE5D7",
+          "#BC9859",
+          "#E6E6E6",
+          "#767676",
+          "#021C13",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F3EBE1",
+        "#FEF7F3",
+        "#FAF7F5",
+        "#FFFFFF",
+        "#221F17",
+        "#FAE5D7"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "370x450",
+      "category_size": "520x700"
+    },
+    "26": {
+      "demo_id": "26",
+      "title": "YogaFit",
+      "global_kit": "26",
+      "palette": {
+        "background": "#81442E",
+        "text": "#1D1D1D",
+        "accent": "#FFFCFC",
+        "all": [
+          "#333333",
+          "#1D1D1D",
+          "#FFFFFF",
+          "#E90909",
+          "#767676",
+          "#FFFCFC"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#81442E",
+        "#EBE1DB"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "390x520",
+      "category_size": "310x400"
+    },
+    "27": {
+      "demo_id": "27",
+      "title": "FitGear",
+      "global_kit": "27",
+      "palette": {
+        "background": "#161616",
+        "text": "#161616",
+        "accent": "#E3FD64",
+        "all": [
+          "#161616",
+          "#FFFFFF",
+          "#E3FD64",
+          "#767676",
+          "#E6E6E6",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#161616"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x530",
+      "category_size": "350x350"
+    },
+    "28": {
+      "demo_id": "28",
+      "title": "NutraSupps",
+      "global_kit": "28",
+      "palette": {
+        "background": "#F0F8F0",
+        "text": "#161616",
+        "accent": "#ABFC7A",
+        "all": [
+          "#11272D",
+          "#FFFFFF",
+          "#ABFC7A",
+          "#767676",
+          "#333333",
+          "#161616",
+          "#F7F7F7",
+          "#ECEDEC",
+          "#273D42",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F0F8F0",
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "330x330",
+      "category_size": "100x100"
+    },
+    "29": {
+      "demo_id": "29",
+      "title": "OrganiFresh",
+      "global_kit": "29",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#F4CB51",
+        "all": [
+          "#224A32",
+          "#408646",
+          "#FFFFFF",
+          "#AE302C",
+          "#767676",
+          "#F9F4DB",
+          "#F4CB51",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#AC2F2C",
+        "#F5EFDF",
+        "#F7E5E4",
+        "#E2EDF2",
+        "#F3F4F3"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "265x265",
+      "category_size": "120x120"
+    },
+    "30": {
+      "demo_id": "30",
+      "title": "Kicksy",
+      "global_kit": "30",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#000000",
+        "accent": "#EDE735",
+        "all": [
+          "#EDE735",
+          "#FFFFFF",
+          "#1D1D1D",
+          "#000000",
+          "#F9F7F6",
+          "#F3ECE2",
+          "#E6E6E6"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "440x440",
+      "category_size": "450x550"
+    },
+    "31": {
+      "demo_id": "31",
+      "title": "Groomy",
+      "global_kit": "31",
+      "palette": {
+        "background": "#F6F4F1",
+        "text": "#0A1A44",
+        "accent": "#1A316D",
+        "all": [
+          "#1A316D",
+          "#FFFFFF",
+          "#0A1A44",
+          "#E6E6E6",
+          "#F7F7F7",
+          "#767676",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F6F4F1",
+        "#DCEEF7"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "300x300",
+      "category_size": "310x400"
+    },
+    "32": {
+      "demo_id": "32",
+      "title": "Roomy",
+      "global_kit": "32",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#363636",
+        "accent": "#61CE70",
+        "all": [
+          "#363636",
+          "#FFFFFF",
+          "#776D50",
+          "#61CE70",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F3EEEA",
+        "#776D50",
+        "#363636",
+        "#F4EEE9"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "350x400",
+      "category_size": "385x400"
+    },
+    "33": {
+      "demo_id": "33",
+      "title": "Living Space",
+      "global_kit": "33",
+      "palette": {
+        "background": "#F6F4F1",
+        "text": "#1D1D1D",
+        "accent": "#474039",
+        "all": [
+          "#FFFFFF",
+          "#474039",
+          "#EDEBE9",
+          "#767676",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F6F4F1",
+        "#504943"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "340x340",
+      "category_size": "440x540"
+    },
+    "34": {
+      "demo_id": "34",
+      "title": "Legacy",
+      "global_kit": "34",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#FDF3F1",
+        "all": [
+          "#6EC1E4",
+          "#54595F",
+          "#7A7A7A",
+          "#61CE70",
+          "#212121",
+          "#FFFFFF",
+          "#7F493D",
+          "#FDF3F1",
+          "#767676",
+          "#363636",
+          "#ECEDEC",
+          "#F7F7F7",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#FDF3F1",
+        "#F9F5F1"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "435x435",
+      "category_size": "960x900"
+    },
+    "35": {
+      "demo_id": "35",
+      "title": "Eclectik",
+      "global_kit": "35",
+      "palette": {
+        "background": "#504943",
+        "text": "#1D1D1D",
+        "accent": "#363636",
+        "all": [
+          "#363636",
+          "#FFFFFF",
+          "#767676",
+          "#E6E6E6",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#504943",
+        "#FFFFFF",
+        "#F6F2EE"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "350x350",
+      "category_size": "120x120"
+    },
+    "36": {
+      "demo_id": "36",
+      "title": "Auracor",
+      "global_kit": "36",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#103A3B",
+        "all": [
+          "#103A3B",
+          "#C25B41",
+          "#FFFFFF",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F2E5DD",
+        "#FAF6F6",
+        "#103A3B",
+        "#F2F2F2",
+        "#F6F6F1"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "520x520",
+      "category_size": "370x370"
+    },
+    "37": {
+      "demo_id": "37",
+      "title": "Kitchenary",
+      "global_kit": "37",
+      "palette": {
+        "background": "#01818F",
+        "text": "#000000",
+        "accent": "#D10015",
+        "all": [
+          "#FFFFFF",
+          "#070F50",
+          "#212326",
+          "#01818F",
+          "#6B7177",
+          "#D10015",
+          "#1A237E",
+          "#FAC8CC",
+          "#F6F6F6",
+          "#000000",
+          "#C1BB4E",
+          "#495D63",
+          "#0096A6",
+          "#767676",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#01818F"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "380x400",
+      "category_size": "190x190"
+    },
+    "38": {
+      "demo_id": "38",
+      "title": "TeknoMart",
+      "global_kit": "38",
+      "palette": {
+        "background": "#0046BE",
+        "text": "#040C13",
+        "accent": "#0046BE",
+        "all": [
+          "#0046BE",
+          "#011977",
+          "#1E2D7D",
+          "#FFFFFF",
+          "#677279",
+          "#040C13",
+          "#EE0000",
+          "#FFBD01",
+          "#FFF204",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#0046BE",
+        "#011977",
+        "#FFFFFF",
+        "#1D1D1D",
+        "#28C1CE",
+        "#E9F4FF"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "320x320",
+      "category_size": "110x110"
+    },
+    "39": {
+      "demo_id": "39",
+      "title": "Electra",
+      "global_kit": "39",
+      "palette": {
+        "background": "#F5F5F5",
+        "text": "#000000",
+        "accent": "#D3FF02",
+        "all": [
+          "#D3FF02",
+          "#FFFFFF",
+          "#282828",
+          "#FFF204",
+          "#000000",
+          "#767676",
+          "#E6E6E6",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F5F5F5",
+        "#FFFFFF",
+        "#F1F1F3"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "525x525",
+      "category_size": "500x500"
+    },
+    "40": {
+      "demo_id": "40",
+      "title": "MicroShip",
+      "global_kit": "40",
+      "palette": {
+        "background": "#F5F5F5",
+        "text": "#040C13",
+        "accent": "#0046BE",
+        "all": [
+          "#0046BE",
+          "#002C78",
+          "#040C13",
+          "#FFFFFF",
+          "#677279",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F5F5F5",
+        "#FFFFFF",
+        "#F5EADF",
+        "#E6E6E6",
+        "#D3643E",
+        "#FFF204"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "500x500",
+      "category_size": "120x90"
+    },
+    "41": {
+      "demo_id": "41",
+      "title": "Elektron",
+      "global_kit": "41",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#D3FF02",
+        "all": [
+          "#D3FF02",
+          "#0046BE",
+          "#1D1D1D",
+          "#FFFFFF",
+          "#282828",
+          "#677279"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F5F5F5",
+        "#F9EDE5"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "900x900",
+      "category_size": "370x450"
+    },
+    "42": {
+      "demo_id": "42",
+      "title": "BigBuy",
+      "global_kit": "42",
+      "palette": {
+        "background": "#F6F6F6",
+        "text": "#1D1D1D",
+        "accent": "#0046BE",
+        "all": [
+          "#0046BE",
+          "#D3FF02",
+          "#1D1D1D",
+          "#FFFFFF",
+          "#013196"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F6F6F6",
+        "#E6E6E6",
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "650x650",
+      "category_size": "30x30"
+    },
+    "43": {
+      "demo_id": "43",
+      "title": "Glimmer",
+      "global_kit": "43",
+      "palette": {
+        "background": "#F4F4F8",
+        "text": "#1D1D1D",
+        "accent": "#767676",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#767676",
+          "#E6E6E6"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F4F4F8",
+        "#AA0019",
+        "#FFE896",
+        "#F7F7F7"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "390x480",
+      "category_size": "310x310"
+    },
+    "44": {
+      "demo_id": "44",
+      "title": "Embrace",
+      "global_kit": "44",
+      "palette": {
+        "background": "#FFF3F2",
+        "text": "#1D1D1D",
+        "accent": "#5C5C5C",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#5C5C5C",
+          "#767676",
+          "#E6E6E6"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFF3F2",
+        "#272222",
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "440x610",
+      "category_size": "345x450"
+    },
+    "45": {
+      "demo_id": "45",
+      "title": "Vervux",
+      "global_kit": "45",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#00174F",
+        "accent": "#C29D84",
+        "all": [
+          "#00174F",
+          "#767676",
+          "#FFFFFF",
+          "#C29D84",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#C29D84",
+        "#F3F3F3"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "450x560",
+      "category_size": "400x450"
+    },
+    "46": {
+      "demo_id": "46",
+      "title": "Momentium",
+      "global_kit": "46",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#000000",
+        "accent": "#333333",
+        "all": [
+          "#333333",
+          "#FFFFFF",
+          "#000000",
+          "#767676",
+          "#E6E6E6",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F3F2F2",
+        "#EDE1DA"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "400x560",
+      "category_size": "400x450"
+    },
+    "47": {
+      "demo_id": "47",
+      "title": "Pulse",
+      "global_kit": "47",
+      "palette": {
+        "background": "#FFF8F2",
+        "text": "#171819",
+        "accent": "#F9F7C3",
+        "all": [
+          "#171819",
+          "#FFFFFF",
+          "#F9F7C3",
+          "#767676",
+          "#E6E6E6",
+          "#F7F7E8",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFF8F2",
+        "#171819",
+        "#FFFFFF",
+        "#F7F7E8"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "600x840",
+      "category_size": "442x650"
+    },
+    "48": {
+      "demo_id": "48",
+      "title": "Artelier",
+      "global_kit": "48",
+      "palette": {
+        "background": "#F9F8F6",
+        "text": "#040C13",
+        "accent": "#A50118",
+        "all": [
+          "#232323",
+          "#FFFFFF",
+          "#E6E6E6",
+          "#040C13",
+          "#767676",
+          "#A50118",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F9F8F6",
+        "#FFFFFF",
+        "#F9F6F6",
+        "#CC0E14"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "320x400",
+      "category_size": "530x650"
+    },
+    "49": {
+      "demo_id": "49",
+      "title": "Heirlum",
+      "global_kit": "49",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#000000",
+        "accent": "#B83D37",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#000000",
+          "#B83D37",
+          "#E6E6E6",
+          "#767676"
+        ]
+      },
+      "background_source": "default",
+      "section_backgrounds": [
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "480x635",
+      "category_size": "960x940"
+    },
+    "50": {
+      "demo_id": "50",
+      "title": "Esscent & Co.",
+      "global_kit": "50",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#E6D4FF",
+        "all": [
+          "#E6D4FF",
+          "#54595F",
+          "#212121",
+          "#FFFFFF",
+          "#767676",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#D9D9D9",
+        "#F9F8F6",
+        "#E6E6E6",
+        "#F3EDE6",
+        "#D02D2F"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "800x800",
+      "category_size": "180x180"
+    },
+    "51": {
+      "demo_id": "51",
+      "title": "Brewed Bliss",
+      "global_kit": "51",
+      "palette": {
+        "background": "#F3F1E7",
+        "text": "#384337",
+        "accent": "#EADAC5",
+        "all": [
+          "#384337",
+          "#7B5F4A",
+          "#EADAC5",
+          "#FFFFFF"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F3F1E7"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "335x335",
+      "category_size": "185x185"
+    },
+    "52": {
+      "demo_id": "52",
+      "title": "Mamma Mia",
+      "global_kit": "52",
+      "palette": {
+        "background": "#F69B9B",
+        "text": "#1D1D1D",
+        "accent": "#E9DED6",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#E9DED6",
+          "#E6E6E6",
+          "#232323",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F69B9B",
+        "#FAEFE9",
+        "#E9DED6"
+      ],
+      "background_tone": "mid",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "310x415",
+      "category_size": "390x450"
+    },
+    "53": {
+      "demo_id": "53",
+      "title": "Radiant Rituals",
+      "global_kit": "53",
+      "palette": {
+        "background": "#F9F0E7",
+        "text": "#141615",
+        "accent": "#A50118",
+        "all": [
+          "#141615",
+          "#FFFFFF",
+          "#767676",
+          "#7496BD",
+          "#A50118",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F9F0E7",
+        "#FFFFFF",
+        "#AA0019"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "790x790",
+      "category_size": "440x600"
+    },
+    "54": {
+      "demo_id": "54",
+      "title": "Aromance",
+      "global_kit": "54",
+      "palette": {
+        "background": "#AA0019",
+        "text": "#141615",
+        "accent": "#071E49",
+        "all": [
+          "#071E49",
+          "#141615",
+          "#FFFFFF",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#AA0019",
+        "#F5C9DD",
+        "#FFFFFF",
+        "#F9F7F1"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "300x300",
+      "category_size": "455x420"
+    },
+    "55": {
+      "demo_id": "55",
+      "title": "Friday Wear",
+      "global_kit": "55",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#1D1D1D",
+        "accent": "#0046BE",
+        "all": [
+          "#212128",
+          "#FFFFFF",
+          "#0046BE",
+          "#767676",
+          "#A50118",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F9DCCE",
+        "#FAF9F5"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "305x410",
+      "category_size": "385x425"
+    },
+    "56": {
+      "demo_id": "56",
+      "title": "Epic Ride",
+      "global_kit": "56",
+      "palette": {
+        "background": "#F5F5F5",
+        "text": "#141615",
+        "accent": "#E20714",
+        "all": [
+          "#E20714",
+          "#1D1D1D",
+          "#F5F5F5",
+          "#FDEDEE",
+          "#FFFFFF",
+          "#E6E6E6",
+          "#141615",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#F5F5F5",
+        "#1D1D1D",
+        "#FFFFFF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "740x740",
+      "category_size": "475x600"
+    },
+    "57": {
+      "demo_id": "57",
+      "title": "Coastline",
+      "global_kit": "57",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#000000",
+        "accent": "#FFF1DD",
+        "all": [
+          "#1D1D1D",
+          "#FFFFFF",
+          "#000000",
+          "#FBF2E6",
+          "#645440",
+          "#ECE0D1",
+          "#767676",
+          "#E6E6E6",
+          "#4C4C67",
+          "#5C788E",
+          "#506A45",
+          "#FFF1DD",
+          "#171819",
+          "#A50118"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#F5EBDF"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "355x535",
+      "category_size": "435x550"
+    },
+    "58": {
+      "demo_id": "58",
+      "title": "Wonderland",
+      "global_kit": "58",
+      "palette": {
+        "background": "#E6E6DE",
+        "text": "#1D1D1D",
+        "accent": "#0D943F",
+        "all": [
+          "#1D1D1D",
+          "#E2472F",
+          "#FFFFFF",
+          "#384337",
+          "#333333",
+          "#0D943F"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#E6E6DE",
+        "#AA0019",
+        "#05D37A",
+        "#E4E32B",
+        "#F55A49",
+        "#68D3D4"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "500x500",
+      "category_size": "260x300"
+    },
+    "59": {
+      "demo_id": "59",
+      "title": "Paw & Play",
+      "global_kit": "59",
+      "palette": {
+        "background": "#1C49C2",
+        "text": "#1D1D1D",
+        "accent": "#002A52",
+        "all": [
+          "#002A52",
+          "#1C49C2",
+          "#002B58",
+          "#FFFFFF",
+          "#FFC80F",
+          "#F66237",
+          "#767676",
+          "#1D1D1D"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#1C49C2",
+        "#F5F5F5",
+        "#5AEFB1",
+        "#FBF256",
+        "#ACDDEF",
+        "#FFFFFF"
+      ],
+      "background_tone": "dark",
+      "accepts_bg_compat": [
+        "dark_bg_only",
+        "any_bg"
+      ],
+      "product_size": "740x740",
+      "category_size": "200x200"
+    },
+    "60": {
+      "demo_id": "60",
+      "title": "Torqly",
+      "global_kit": "60",
+      "palette": {
+        "background": "#FFFFFF",
+        "text": "#292F36",
+        "accent": "#EA4A01",
+        "all": [
+          "#EA4A01",
+          "#292F36",
+          "#FFFFFF",
+          "#767676"
+        ]
+      },
+      "background_source": "home_template",
+      "section_backgrounds": [
+        "#FFFFFF",
+        "#FFF3F3",
+        "#EFEFEF",
+        "#EA4A01"
+      ],
+      "background_tone": "light",
+      "accepts_bg_compat": [
+        "light_bg_only",
+        "any_bg"
+      ],
+      "product_size": "385x420",
+      "category_size": "200x200"
+    }
+  }
+}

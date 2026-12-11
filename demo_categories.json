@@ -1,0 +1,609 @@
+{
+  "_note": "Suggested category per demo, produced by running each demo description through the classifier. IMPORTANT: the classifier is trained on short seller prompts, not long marketing copy, so it is operating outside its training distribution here. Treat suggested_category as a starting point. Every entry with needs_review=true must be confirmed by a human. Known bad examples: 'Elektron' came out as Books but is Electronics.",
+  "_usage": "Add the confirmed value as a 'category' field on each demo in templates.json, then filter demos by category before asking the LLM to choose 3. This turns a 60-way guess into a ~5-way choice.",
+  "total_demos": 60,
+  "auto_accepted": 41,
+  "needs_review": 19,
+  "demos": [
+    {
+      "id": "1",
+      "title": "Couture",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Footwear",
+      "confidence": 0.34,
+      "needs_review": true,
+      "products_size": "450x630",
+      "global_kit": "1"
+    },
+    {
+      "id": "2",
+      "title": "ReadyWear",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.553,
+      "needs_review": true,
+      "products_size": "400x500",
+      "global_kit": "2"
+    },
+    {
+      "id": "3",
+      "title": "Diffusion",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.466,
+      "needs_review": true,
+      "products_size": "360x485",
+      "global_kit": "3"
+    },
+    {
+      "id": "4",
+      "title": "Bridge",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Clothing",
+      "confidence": 0.346,
+      "needs_review": true,
+      "products_size": "400x460",
+      "global_kit": "4"
+    },
+    {
+      "id": "5",
+      "title": "Masketier",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Clothing",
+      "confidence": 0.381,
+      "needs_review": true,
+      "products_size": "450x600",
+      "global_kit": "5"
+    },
+    {
+      "id": "6",
+      "title": "Retromark",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.492,
+      "needs_review": true,
+      "products_size": "335x335",
+      "global_kit": "6"
+    },
+    {
+      "id": "7",
+      "title": "Fushion",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.733,
+      "needs_review": false,
+      "products_size": "335x450",
+      "global_kit": "7"
+    },
+    {
+      "id": "8",
+      "title": "Ecology",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.91,
+      "needs_review": false,
+      "products_size": "450x670",
+      "global_kit": "8"
+    },
+    {
+      "id": "9",
+      "title": "Bohemian",
+      "suggested_category": "Clothing",
+      "alternative_category": "Books",
+      "confidence": 0.783,
+      "needs_review": false,
+      "products_size": "450x560",
+      "global_kit": "9"
+    },
+    {
+      "id": "10",
+      "title": "Auralista",
+      "suggested_category": "Clothing",
+      "alternative_category": "Footwear",
+      "confidence": 0.408,
+      "needs_review": true,
+      "products_size": "450x450",
+      "global_kit": "10"
+    },
+    {
+      "id": "11",
+      "title": "Meniac",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.913,
+      "needs_review": false,
+      "products_size": "280x350",
+      "global_kit": "11"
+    },
+    {
+      "id": "12",
+      "title": "Causual",
+      "suggested_category": "Clothing",
+      "alternative_category": "Other",
+      "confidence": 0.549,
+      "needs_review": true,
+      "products_size": "435x600",
+      "global_kit": "12"
+    },
+    {
+      "id": "13",
+      "title": "Kinetic",
+      "suggested_category": "Clothing",
+      "alternative_category": "Other",
+      "confidence": 0.709,
+      "needs_review": false,
+      "products_size": "340x490",
+      "global_kit": "13"
+    },
+    {
+      "id": "14",
+      "title": "Gracefully",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Clothing",
+      "confidence": 0.514,
+      "needs_review": false,
+      "products_size": "340x510",
+      "global_kit": "14"
+    },
+    {
+      "id": "15",
+      "title": "Modestaan",
+      "suggested_category": "Clothing",
+      "alternative_category": "Books",
+      "confidence": 0.895,
+      "needs_review": false,
+      "products_size": "340x510",
+      "global_kit": "15"
+    },
+    {
+      "id": "16",
+      "title": "Desilusive",
+      "suggested_category": "Health",
+      "alternative_category": "Other",
+      "confidence": 0.804,
+      "needs_review": false,
+      "products_size": "315x470",
+      "global_kit": "16"
+    },
+    {
+      "id": "17",
+      "title": "Comforte",
+      "suggested_category": "Clothing",
+      "alternative_category": "Other",
+      "confidence": 0.867,
+      "needs_review": false,
+      "products_size": "450x600",
+      "global_kit": "17"
+    },
+    {
+      "id": "18",
+      "title": "Veloure",
+      "suggested_category": "Clothing",
+      "alternative_category": "Books",
+      "confidence": 0.948,
+      "needs_review": false,
+      "products_size": "400x530",
+      "global_kit": "18"
+    },
+    {
+      "id": "19",
+      "title": "Bridalla",
+      "suggested_category": "Clothing",
+      "alternative_category": "Footwear",
+      "confidence": 0.888,
+      "needs_review": false,
+      "products_size": "400x550",
+      "global_kit": "19"
+    },
+    {
+      "id": "20",
+      "title": "Comfooter",
+      "suggested_category": "Footwear",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.358,
+      "needs_review": true,
+      "products_size": "330x330",
+      "global_kit": "20"
+    },
+    {
+      "id": "21",
+      "title": "Vessoul",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Other",
+      "confidence": 0.548,
+      "needs_review": false,
+      "products_size": "410x410",
+      "global_kit": "21"
+    },
+    {
+      "id": "22",
+      "title": "Handmadin",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Other",
+      "confidence": 0.972,
+      "needs_review": false,
+      "products_size": "410x410",
+      "global_kit": "22"
+    },
+    {
+      "id": "23",
+      "title": "Eleglance",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Clothing",
+      "confidence": 0.983,
+      "needs_review": false,
+      "products_size": "450x565",
+      "global_kit": "23"
+    },
+    {
+      "id": "24",
+      "title": "Timemachine",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Clothing",
+      "confidence": 0.659,
+      "needs_review": false,
+      "products_size": "370x450",
+      "global_kit": "24"
+    },
+    {
+      "id": "25",
+      "title": "Glowrious",
+      "suggested_category": "Beauty",
+      "alternative_category": "Health",
+      "confidence": 0.972,
+      "needs_review": false,
+      "products_size": "370x450",
+      "global_kit": "25"
+    },
+    {
+      "id": "26",
+      "title": "YogaFit",
+      "suggested_category": "Sports",
+      "alternative_category": "Books",
+      "confidence": 0.45,
+      "needs_review": true,
+      "products_size": "390x520",
+      "global_kit": "26"
+    },
+    {
+      "id": "27",
+      "title": "FitGear",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Clothing",
+      "confidence": 0.29,
+      "needs_review": true,
+      "products_size": "450x530",
+      "global_kit": "27"
+    },
+    {
+      "id": "28",
+      "title": "NutraSupps",
+      "suggested_category": "Health",
+      "alternative_category": "Books",
+      "confidence": 0.744,
+      "needs_review": false,
+      "products_size": "330x330",
+      "global_kit": "28"
+    },
+    {
+      "id": "29",
+      "title": "OrganiFresh",
+      "suggested_category": "Grocery",
+      "alternative_category": "Health",
+      "confidence": 0.828,
+      "needs_review": false,
+      "products_size": "265x265",
+      "global_kit": "29"
+    },
+    {
+      "id": "30",
+      "title": "Kicksy",
+      "suggested_category": "Footwear",
+      "alternative_category": "Sports",
+      "confidence": 0.976,
+      "needs_review": false,
+      "products_size": "440x440",
+      "global_kit": "30"
+    },
+    {
+      "id": "31",
+      "title": "Groomy",
+      "suggested_category": "Beauty",
+      "alternative_category": "Health",
+      "confidence": 0.522,
+      "needs_review": true,
+      "products_size": "300x300",
+      "global_kit": "31"
+    },
+    {
+      "id": "32",
+      "title": "Roomy",
+      "suggested_category": "Furniture & Interior",
+      "alternative_category": "Other",
+      "confidence": 0.951,
+      "needs_review": false,
+      "products_size": "350x400",
+      "global_kit": "32"
+    },
+    {
+      "id": "33",
+      "title": "Living Space",
+      "suggested_category": "Furniture & Interior",
+      "alternative_category": "Other",
+      "confidence": 0.824,
+      "needs_review": false,
+      "products_size": "340x340",
+      "global_kit": "33"
+    },
+    {
+      "id": "34",
+      "title": "Legacy",
+      "suggested_category": "Furniture & Interior",
+      "alternative_category": "Books",
+      "confidence": 0.797,
+      "needs_review": false,
+      "products_size": "435x435",
+      "global_kit": "34"
+    },
+    {
+      "id": "35",
+      "title": "Eclectik",
+      "suggested_category": "Furniture & Interior",
+      "alternative_category": "Books",
+      "confidence": 0.74,
+      "needs_review": false,
+      "products_size": "350x350",
+      "global_kit": "35"
+    },
+    {
+      "id": "36",
+      "title": "Auracor",
+      "suggested_category": "Books",
+      "alternative_category": "Furniture & Interior",
+      "confidence": 0.602,
+      "needs_review": false,
+      "products_size": "520x520",
+      "global_kit": "36"
+    },
+    {
+      "id": "37",
+      "title": "Kitchenary",
+      "suggested_category": "Other",
+      "alternative_category": "Furniture & Interior",
+      "confidence": 0.793,
+      "needs_review": false,
+      "products_size": "380x400",
+      "global_kit": "37"
+    },
+    {
+      "id": "38",
+      "title": "TeknoMart",
+      "suggested_category": "Electronics",
+      "alternative_category": "Health",
+      "confidence": 0.942,
+      "needs_review": false,
+      "products_size": "320x320",
+      "global_kit": "38"
+    },
+    {
+      "id": "39",
+      "title": "Electra",
+      "suggested_category": "Electronics",
+      "alternative_category": "Health",
+      "confidence": 0.978,
+      "needs_review": false,
+      "products_size": "525x525",
+      "global_kit": "39"
+    },
+    {
+      "id": "40",
+      "title": "MicroShip",
+      "suggested_category": "Books",
+      "alternative_category": "Electronics",
+      "confidence": 0.532,
+      "needs_review": false,
+      "products_size": "500x500",
+      "global_kit": "40"
+    },
+    {
+      "id": "41",
+      "title": "Elektron",
+      "suggested_category": "Books",
+      "alternative_category": "Health",
+      "confidence": 0.322,
+      "needs_review": true,
+      "products_size": "900x900",
+      "global_kit": "41"
+    },
+    {
+      "id": "42",
+      "title": "BigBuy",
+      "suggested_category": "Electronics",
+      "alternative_category": "Other",
+      "confidence": 0.898,
+      "needs_review": false,
+      "products_size": "650x650",
+      "global_kit": "42"
+    },
+    {
+      "id": "43",
+      "title": "Glimmer",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Other",
+      "confidence": 0.418,
+      "needs_review": true,
+      "products_size": "390x480",
+      "global_kit": "43"
+    },
+    {
+      "id": "44",
+      "title": "Embrace",
+      "suggested_category": "Books",
+      "alternative_category": "Health",
+      "confidence": 0.356,
+      "needs_review": true,
+      "products_size": "440x610",
+      "global_kit": "44"
+    },
+    {
+      "id": "45",
+      "title": "Vervux",
+      "suggested_category": "Clothing",
+      "alternative_category": "Books",
+      "confidence": 0.523,
+      "needs_review": false,
+      "products_size": "450x560",
+      "global_kit": "45"
+    },
+    {
+      "id": "46",
+      "title": "Momentium",
+      "suggested_category": "Clothing",
+      "alternative_category": "Other",
+      "confidence": 0.798,
+      "needs_review": false,
+      "products_size": "400x560",
+      "global_kit": "46"
+    },
+    {
+      "id": "47",
+      "title": "Pulse",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.461,
+      "needs_review": true,
+      "products_size": "600x840",
+      "global_kit": "47"
+    },
+    {
+      "id": "48",
+      "title": "Artelier",
+      "suggested_category": "Clothing",
+      "alternative_category": "Other",
+      "confidence": 0.633,
+      "needs_review": false,
+      "products_size": "320x400",
+      "global_kit": "48"
+    },
+    {
+      "id": "49",
+      "title": "Heirlum",
+      "suggested_category": "Bags & Accessories",
+      "alternative_category": "Clothing",
+      "confidence": 0.606,
+      "needs_review": false,
+      "products_size": "480x635",
+      "global_kit": "49"
+    },
+    {
+      "id": "50",
+      "title": "Esscent & Co.",
+      "suggested_category": "Beauty",
+      "alternative_category": "Other",
+      "confidence": 0.735,
+      "needs_review": false,
+      "products_size": "800x800",
+      "global_kit": "50"
+    },
+    {
+      "id": "51",
+      "title": "Brewed Bliss",
+      "suggested_category": "Grocery",
+      "alternative_category": "Health",
+      "confidence": 0.83,
+      "needs_review": false,
+      "products_size": "335x335",
+      "global_kit": "51"
+    },
+    {
+      "id": "52",
+      "title": "Mamma Mia",
+      "suggested_category": "Clothing",
+      "alternative_category": "Books",
+      "confidence": 0.974,
+      "needs_review": false,
+      "products_size": "310x415",
+      "global_kit": "52"
+    },
+    {
+      "id": "53",
+      "title": "Radiant Rituals",
+      "suggested_category": "Beauty",
+      "alternative_category": "Health",
+      "confidence": 0.5,
+      "needs_review": true,
+      "products_size": "790x790",
+      "global_kit": "53"
+    },
+    {
+      "id": "54",
+      "title": "Aromance",
+      "suggested_category": "Health",
+      "alternative_category": "Other",
+      "confidence": 0.919,
+      "needs_review": false,
+      "products_size": "300x300",
+      "global_kit": "54"
+    },
+    {
+      "id": "55",
+      "title": "Friday Wear",
+      "suggested_category": "Clothing",
+      "alternative_category": "Footwear",
+      "confidence": 0.468,
+      "needs_review": true,
+      "products_size": "305x410",
+      "global_kit": "55"
+    },
+    {
+      "id": "56",
+      "title": "Epic Ride",
+      "suggested_category": "Footwear",
+      "alternative_category": "Other",
+      "confidence": 0.489,
+      "needs_review": true,
+      "products_size": "740x740",
+      "global_kit": "56"
+    },
+    {
+      "id": "57",
+      "title": "Coastline",
+      "suggested_category": "Clothing",
+      "alternative_category": "Bags & Accessories",
+      "confidence": 0.91,
+      "needs_review": false,
+      "products_size": "355x535",
+      "global_kit": "57"
+    },
+    {
+      "id": "58",
+      "title": "Wonderland",
+      "suggested_category": "Toys & Games",
+      "alternative_category": "Other",
+      "confidence": 0.988,
+      "needs_review": false,
+      "products_size": "500x500",
+      "global_kit": "58"
+    },
+    {
+      "id": "59",
+      "title": "Paw & Play",
+      "suggested_category": "Pet Supplies",
+      "alternative_category": "Health",
+      "confidence": 0.915,
+      "needs_review": false,
+      "products_size": "740x740",
+      "global_kit": "59"
+    },
+    {
+      "id": "60",
+      "title": "Torqly",
+      "suggested_category": "Other",
+      "alternative_category": "Health",
+      "confidence": 0.987,
+      "needs_review": false,
+      "products_size": "385x420",
+      "global_kit": "60"
+    }
+  ]
+}

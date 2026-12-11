@@ -1,0 +1,25 @@
+{
+  "model_version": "v2.1",
+  "trained_at": "2026-08-12 14:46:58",
+  "train_rows": 28600,
+  "categories": [
+    "Bags & Accessories",
+    "Beauty",
+    "Books",
+    "Clothing",
+    "Electronics",
+    "Footwear",
+    "Furniture & Interior",
+    "Grocery",
+    "Health",
+    "Other",
+    "Pet Supplies",
+    "Sports",
+    "Toys & Games"
+  ],
+  "n_categories": 13,
+  "calibration": "sigmoid/cv=3",
+  "features": "char_wb(3,5)x60k + word(1,2)x40k",
+  "classifier": "LogisticRegression(C=6.0) + sigmoid calibration",
+  "train_seconds": 42.8
+}

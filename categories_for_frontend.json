@@ -1,0 +1,73 @@
+{
+  "_note": "The categories the frontend dropdown must offer. 'Other' is a real option, not a fallback: a seller who has not decided gets a general store. When Other is chosen the frontend should also collect free text, which is the only input the classifier ever sees.",
+  "_order": "Listed in the order shown to users. Other is deliberately last.",
+  "categories": [
+    {
+      "value": "Clothing",
+      "label": "Clothing",
+      "examples": "kurti, shirt, jeans, shalwar kameez, sherwani, saree, jacket, hoodie, pajamas, leggings"
+    },
+    {
+      "value": "Footwear",
+      "label": "Footwear",
+      "examples": "shoes, sneakers, sandals, heels, boots, slippers, chappal, school shoes"
+    },
+    {
+      "value": "Bags & Accessories",
+      "label": "Bags & Accessories",
+      "examples": "handbag, backpack, wallet, belt, wrist watch, earrings, sunglasses, suitcase"
+    },
+    {
+      "value": "Beauty",
+      "label": "Beauty",
+      "examples": "serum, lipstick, shampoo, perfume, beard oil, makeup brushes, hair dryer"
+    },
+    {
+      "value": "Electronics",
+      "label": "Electronics",
+      "examples": "earbuds, power bank, laptop stand, smartwatch, security camera, blender, kettle, air fryer, iron, fan, vacuum cleaner"
+    },
+    {
+      "value": "Furniture & Interior",
+      "label": "Furniture & Interior",
+      "examples": "sofa, bed, wardrobe, desk, bookshelf, lamp, kitchen cabinet, cookware, pots and pans, dinner sets, cutlery, bedsheets, towels"
+    },
+    {
+      "value": "Health",
+      "label": "Health",
+      "examples": "omega 3, multivitamin, whey protein, BP monitor, first aid kit, baby care, herbal remedies"
+    },
+    {
+      "value": "Sports",
+      "label": "Sports",
+      "examples": "dumbbells, football, cricket bat, yoga mat, camping tent, adult bicycle, gym gear"
+    },
+    {
+      "value": "Grocery",
+      "label": "Grocery",
+      "examples": "rice, flour, tea, coffee, snacks, dairy, spices, bakery items, organic foods"
+    },
+    {
+      "value": "Books",
+      "label": "Books",
+      "examples": "novels, textbooks, children's story books, coloring books, notebooks, pens, paint sets"
+    },
+    {
+      "value": "Pet Supplies",
+      "label": "Pet Supplies",
+      "examples": "dog collar, cat litter, pet food, aquarium, bird cage, chew toy, pet shampoo"
+    },
+    {
+      "value": "Toys & Games",
+      "label": "Toys & Games",
+      "examples": "building blocks, dolls, action figures, board games, chess, puzzles, kids bicycle, baby rattle"
+    },
+    {
+      "value": "Other",
+      "label": "Other / not sure yet",
+      "examples": "gifts, party supplies, car accessories, or a general store",
+      "requires_description": true,
+      "description_placeholder": "Tell us what you sell \u2014 English or Urdu, both work"
+    }
+  ]
+}
